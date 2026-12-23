@@ -23,7 +23,7 @@
 
 Sou desenvolvedor focado em **educação e tecnologia**. Gosto de transformar ideias em produtos reais — com banco, auth, deploy e usuário de verdade no outro lado.
 
-Criei o **[Hexavante](https://github.com/nicolaskmazzini-coder/Hexavante)**, plataforma educacional que estou evoluindo no meu TCC: cursos com vídeo, simulados gamificados, ranking, certificados, loja virtual e comunidade com mensagens privadas — voltada para quem estuda **TI**, **ENEM** e vestibular.
+Criei o **[Hexavante](https://github.com/nicolaskmazzini-coder/Hexavante-Project)**, plataforma educacional que estou evoluindo no meu TCC: cursos com vídeo, simulados gamificados, ranking, certificados, loja virtual e comunidade com mensagens privadas — voltada para quem estuda **TI**, **ENEM** e vestibular.
 
 Não busco o README perfeito de template; busco código que funciona e documentação que alguém consegue rodar na primeira tentativa.
 
@@ -51,8 +51,8 @@ const nicolas = {
 
 ### Projeto em destaque
 
-<a href="https://github.com/nicolaskmazzini-coder/Hexavante">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nicolaskmazzini-coder&repo=Hexavante&theme=tokyonight&hide_border=true&border_radius=12" alt="Hexavante Project" />
+<a href="https://github.com/nicolaskmazzini-coder/Hexavante-Project">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nicolaskmazzini-coder&repo=Hexavante-Project&theme=tokyonight&hide_border=true&border_radius=12" alt="Hexavante Project" />
 </a>
 
 **Hexavante** — plataforma educacional full-stack (Next.js 16 + Prisma + MariaDB)
@@ -67,7 +67,7 @@ const nicolas = {
 | 📜 Certificados | Emissão e verificação por código |
 | 🛡️ Moderação | Painel admin, aprovação de conteúdo |
 
-🔗 Repositório: [github.com/nicolaskmazzini-coder/Hexavante](https://github.com/nicolaskmazzini-coder/Hexavante)
+🔗 Repositório: [github.com/nicolaskmazzini-coder/Hexavante-Project](https://github.com/nicolaskmazzini-coder/Hexavante-Project)
 
 ### GitHub Stats
 
@@ -88,7 +88,7 @@ const nicolas = {
 
 I'm a developer focused on **education and technology**. I like turning ideas into real products — with a database, auth, deployment, and actual users on the other end.
 
-I built **[Hexavante](https://github.com/nicolaskmazzini-coder/Hexavante)**, an educational platform I'm evolving as my thesis project: video courses, gamified practice exams, leaderboards, certificates, a virtual shop, and a community with private messaging — aimed at **IT students**, **ENEM** prep, and university entrance exams.
+I built **[Hexavante](https://github.com/nicolaskmazzini-coder/Hexavante-Project)**, an educational platform I'm evolving as my thesis project: video courses, gamified practice exams, leaderboards, certificates, a virtual shop, and a community with private messaging — aimed at **IT students**, **ENEM** prep, and university entrance exams.
 
 I'm not chasing the perfect template README; I chase code that works and docs someone can run on the first try.
 
@@ -98,7 +98,7 @@ Same stack as above — Next.js, TypeScript, Prisma, MariaDB, Tailwind, shadcn/u
 
 ### Featured project
 
-**Hexavante** — full-stack learning platform ([repo](https://github.com/nicolaskmazzini-coder/Hexavante))
+**Hexavante** — full-stack learning platform ([repo](https://github.com/nicolaskmazzini-coder/Hexavante-Project))
 
 Courses · Practice exams · XP & coins · Shop · Social feed & DMs · Certificates · Moderation panel
 
