@@ -1,37 +1,44 @@
-<h1 align="center">Nicolas Kmazzini</h1>
+<h1 align="center">Nicolas Kirsch Mazzini</h1>
 
 <p align="center">
   <strong>Desenvolvedor full-stack · Educação e jogos</strong><br/>
-  <em>Full-stack developer · Education and games</em>
+  Busco <strong>estágio ou vaga júnior</strong> em desenvolvimento web ou de software
 </p>
 
 <p align="center">
-  <a href="#pt">🇧🇷 Português</a> · <a href="#en">🇺🇸 English</a>
+  <a href="https://portifolio-a251d.web.app">Portfólio</a> ·
+  <a href="https://www.linkedin.com/in/nicolas-kirsch-mazzini-9308723a5/">LinkedIn</a> ·
+  <a href="mailto:nicolas_kirschmazzini@hotmail.com">E-mail</a> ·
+  <a href="#en">English</a>
 </p>
 
 ---
 
-<a id="pt"></a>
+## Olá, eu sou o Nicolas
 
-## 🇧🇷 Olá, eu sou o Nicolas
+Sou técnico em Informática para Internet pela Fito e gosto de transformar ideias em produtos completos: banco de dados, autenticação, deploy e gente usando do outro lado.
 
-Sou desenvolvedor full-stack e gosto de transformar ideias em produtos reais, com banco, autenticação, deploy e gente usando do outro lado.
+Liderei o **Hexavante**, meu TCC, uma plataforma de estudos com web, desktop e mobile. Hoje desenvolvo o **Hexascholls**, uma plataforma para escolas, e o **Stick Fight**, um jogo de luta para o navegador.
 
-Concluí meu TCC com o **Hexavante**, uma plataforma de estudos que está no ar. Agora trabalho no **Hexascholls**, uma plataforma para escolas, e no **Stick Fight**, um jogo de luta para o navegador.
+### 🎓 Hexavante · TCC concluído
 
-💼 Busco **estágio ou vaga júnior** em desenvolvimento web ou de software.
+<a href="https://github.com/nicolaskmazzini-coder/Hexavante">
+  <img src="https://raw.githubusercontent.com/nicolaskmazzini-coder/Hexavante/main/imagens/site.png" alt="Página inicial do Hexavante" width="700" />
+</a>
+
+Plataforma de estudos para TI, ENEM e vestibular, feita em grupo sob minha liderança.
+
+- Cursos em vídeo e simulados com correção automática e gabarito comentado
+- XP, níveis, conquistas, ranking por temporada e loja de itens
+- Certificados em PDF com código de verificação
+
+`Fastify` `Next.js` `TypeScript` `Prisma` `MariaDB` `Redis` `Electron` `React Native` `Docker`
+
+**[Ver telas e arquitetura →](https://github.com/nicolaskmazzini-coder/Hexavante)** · **[Site →](https://hexavante.com.br)**
 
 ### 🏫 Hexascholls · em desenvolvimento
 
-<a href="https://github.com/nicolaskmazzini-coder/Hexascholls">
-  <img src="https://raw.githubusercontent.com/nicolaskmazzini-coder/Hexascholls/main/imagens/pagina-inicial.png" alt="Página inicial do Hexascholls" width="700" />
-</a>
-
-Plataforma escolar gamificada, do Fundamental I ao Ensino Técnico.
-
-- **Uma interface para cada idade:** a tela se adapta à série do aluno.
-- **Jogos feitos pelo professor:** quiz, associação e ordenação a partir do conteúdo da aula.
-- **Privacidade desde o início:** dados pessoais cifrados, chat supervisionado pela coordenação e recursos de LGPD.
+Plataforma escolar gamificada, do Fundamental I ao Ensino Técnico, com uma interface para cada idade, jogos criados pelo professor e privacidade desde o início (dados cifrados e recursos de LGPD).
 
 `Next.js` `React` `TypeScript` `PostgreSQL` `Prisma` `Vitest` `Playwright` `Docker`
 
@@ -39,27 +46,19 @@ Plataforma escolar gamificada, do Fundamental I ao Ensino Técnico.
 
 ### 🥊 Stick Fight · jogável
 
-Jogo de luta de stickman com 8 lutadores e criador de personagens. Tem modos arcade, torneio e sobrevivência, câmera lenta e gravação da luta em vídeo.
+Jogo de luta de stickman no navegador: 15 lutadores, modo história, criador de personagem e ranking global. Animação procedural em Canvas, sem motor de jogo.
 
-**[Jogar no navegador →](https://stick-fighter-23d02.web.app/)**
+`JavaScript` `HTML5 Canvas` `Web Audio` `Firebase`
 
-### 🎓 Hexavante · TCC concluído
+**[Jogar →](https://stick-fighter-23d02.web.app/)** · **[Ver projeto →](https://github.com/nicolaskmazzini-coder/Stick-Fight)**
 
-<a href="https://hexavante.com.br">
-  <img src="https://raw.githubusercontent.com/nicolaskmazzini-coder/Hexavante/main/imagens/site.png" alt="Página inicial do Hexavante" width="700" />
-</a>
+### 🗂️ Organizador Pessoal · código aberto
 
-Plataforma de estudos para TI, ENEM e vestibular. Foi um projeto em grupo, que eu liderei.
+App desktop para Linux que sugere onde guardar arquivos e só move com aprovação, com histórico para desfazer. Python, GTK4 e SQLite, com mais de 170 testes automatizados.
 
-- **Estudo:** cursos em vídeo e simulados com correção automática e gabarito comentado.
-- **Motivação:** XP, níveis, conquistas, ranking por temporada e loja de itens.
-- **Certificados:** PDF com código de verificação e página pública.
+**[Ver código →](https://github.com/nicolaskmazzini-coder/Organizador-Pessoal)**
 
-`Fastify` `Next.js` `TypeScript` `Prisma` `MariaDB` `Redis` `Electron` `React Native` `Docker`
-
-**[Visitar o site →](https://hexavante.com.br)** · **[Ver telas e arquitetura →](https://github.com/nicolaskmazzini-coder/Hexavante)**
-
-> 🔒 O código do Hexavante e do Hexascholls é privado. O acesso para avaliação pode ser combinado comigo.
+> 🔒 O código do Hexavante, do Hexascholls e do Stick Fight é privado. O acesso para avaliação pode ser combinado comigo.
 
 ### 🛠️ Tecnologias
 
@@ -67,54 +66,17 @@ Plataforma de estudos para TI, ENEM e vestibular. Foi um projeto em grupo, que e
 |------|-------------|
 | Front-end | Next.js, React, TypeScript, Tailwind CSS |
 | Back-end | Node.js, Fastify, Prisma, Auth.js |
-| Dados | PostgreSQL, MariaDB, Redis |
-| Desktop e mobile | Electron, React Native, Expo |
-| Testes e deploy | Vitest, Playwright, Docker, Nginx, Caddy |
+| Dados | PostgreSQL, MariaDB, Redis, SQLite |
+| Desktop e mobile | Electron, React Native, Expo, GTK4 |
+| Outras linguagens | Python, Java |
+| Testes e deploy | Vitest, Playwright, pytest, JUnit, Docker, Nginx, Caddy, Linux |
 
-📖 **Estudando agora:** cibersegurança, com foco em segurança defensiva, forense digital e pentest.
+📖 **Estudando agora:** cibersegurança (segurança defensiva, forense digital e pentest).
 
 ---
 
 <a id="en"></a>
 
-## 🇺🇸 Hi, I'm Nicolas
+## 🇺🇸 In English
 
-I'm a full-stack developer who likes turning ideas into real products, with a database, authentication, deployment and people using them on the other end.
-
-I completed my final course project with **Hexavante**, a study platform that is now live. I'm currently working on **Hexascholls**, a platform for schools, and **Stick Fight**, a browser fighting game.
-
-💼 I'm looking for an **internship or junior role** in web or software development.
-
-### 🏫 Hexascholls · in development
-
-A gamified school platform, from elementary school to technical education.
-
-- **An interface for each age group:** the screen adapts to the student's grade.
-- **Games made by teachers:** quiz, matching and ordering games built from class content.
-- **Privacy from the start:** encrypted personal data, chat supervised by school staff, and tools for LGPD, Brazil's data protection law.
-
-`Next.js` `React` `TypeScript` `PostgreSQL` `Prisma` `Vitest` `Playwright` `Docker`
-
-**[Explore the project →](https://github.com/nicolaskmazzini-coder/Hexascholls)** (in Portuguese)
-
-### 🥊 Stick Fight · playable
-
-A stickman fighting game with 8 fighters and a character creator. It has arcade, tournament and survival modes, slow motion and video recording of your fights.
-
-**[Play in your browser →](https://stick-fighter-23d02.web.app/)** (in Portuguese)
-
-### 🎓 Hexavante · completed final project
-
-A study platform for IT, ENEM (Brazil's national high school exam) and university entrance exams. It was a group project, and I led the team.
-
-- **Learning:** video courses and practice exams with automatic grading and explained answers.
-- **Motivation:** XP, levels, achievements, seasonal leaderboard and item shop.
-- **Certificates:** PDF with a verification code and a public page.
-
-`Fastify` `Next.js` `TypeScript` `Prisma` `MariaDB` `Redis` `Electron` `React Native` `Docker`
-
-**[Visit the site →](https://hexavante.com.br)** · **[See screens and architecture →](https://github.com/nicolaskmazzini-coder/Hexavante)** (in Portuguese)
-
-> 🔒 The source code of Hexavante and Hexascholls is private. Contact me to arrange access for evaluation.
-
-📖 **Currently studying:** cybersecurity, focusing on defensive security, digital forensics and pentesting.
+Full-stack developer from Brazil, looking for an **internship or junior role**. I led **Hexavante**, a study platform with web, desktop and mobile apps (my final course project), and I'm building **Hexascholls**, a gamified school platform, and **Stick Fight**, a browser fighting game. Main stack: TypeScript, Next.js, Node.js, Prisma, PostgreSQL/MariaDB and Docker. Project pages are in Portuguese.
